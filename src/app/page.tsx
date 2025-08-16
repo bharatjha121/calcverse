@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Calculator, Percent, HeartPulse, Lightbulb, MoveRight, Landmark } from 'lucide-react';
+import { Calculator, Percent, HeartPulse, MoveRight, Landmark } from 'lucide-react';
 
 const calculators = [
   {
@@ -26,12 +26,6 @@ const calculators = [
     icon: <Landmark className="h-8 w-8 text-primary" />,
     title: 'Financial Calculators',
     description: 'EMI, Deposits, and other financial tools for the Indian market.',
-  },
-  {
-    href: '/seo-insights',
-    icon: <Lightbulb className="h-8 w-8 text-primary" />,
-    title: 'AI SEO Insights',
-    description: 'Get AI-powered keyword suggestions for your content.',
   },
 ];
 

@@ -14,7 +14,6 @@ const navLinks = [
   { href: '/percentage-calculator', label: 'Percentage Calculator' },
   { href: '/bmi-calculator', label: 'BMI Calculator' },
   { href: '/financial-calculators', label: 'Financial Calculators' },
-  { href: '/seo-insights', label: 'SEO Insights' },
 ];
 
 export default function Header() {
