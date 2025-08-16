@@ -4,6 +4,12 @@ import { Calculator, Percent, HeartPulse, MoveRight, Landmark } from 'lucide-rea
 
 const calculators = [
   {
+    href: '/financial-calculators',
+    icon: <Landmark className="h-8 w-8 text-primary" />,
+    title: 'Financial Calculators',
+    description: 'EMI, Deposits, and other financial tools for the Indian market.',
+  },
+  {
     href: '/unit-converter',
     icon: <Calculator className="h-8 w-8 text-primary" />,
     title: 'Unit Converter',
@@ -20,12 +26,6 @@ const calculators = [
     icon: <HeartPulse className="h-8 w-8 text-primary" />,
     title: 'BMI Calculator',
     description: 'Calculate your Body Mass Index to monitor your health.',
-  },
-  {
-    href: '/financial-calculators',
-    icon: <Landmark className="h-8 w-8 text-primary" />,
-    title: 'Financial Calculators',
-    description: 'EMI, Deposits, and other financial tools for the Indian market.',
   },
 ];
 
