@@ -13,6 +13,7 @@ const navLinks = [
   { href: '/unit-converter', label: 'Unit Converter' },
   { href: '/percentage-calculator', label: 'Percentage Calculator' },
   { href: '/bmi-calculator', label: 'BMI Calculator' },
+  { href: '/financial-calculators', label: 'Financial Calculators' },
   { href: '/seo-insights', label: 'SEO Insights' },
 ];
 

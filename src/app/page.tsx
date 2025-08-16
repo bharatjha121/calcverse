@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Calculator, Percent, HeartPulse, Lightbulb, MoveRight } from 'lucide-react';
+import { Calculator, Percent, HeartPulse, Lightbulb, MoveRight, Landmark } from 'lucide-react';
 
 const calculators = [
   {
@@ -20,6 +20,12 @@ const calculators = [
     icon: <HeartPulse className="h-8 w-8 text-primary" />,
     title: 'BMI Calculator',
     description: 'Calculate your Body Mass Index to monitor your health.',
+  },
+  {
+    href: '/financial-calculators',
+    icon: <Landmark className="h-8 w-8 text-primary" />,
+    title: 'Financial Calculators',
+    description: 'EMI, Deposits, and other financial tools for the Indian market.',
   },
   {
     href: '/seo-insights',
@@ -42,7 +48,7 @@ export default function Home() {
       </section>
 
       <section className="mt-16">
-        <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-2">
+        <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {calculators.map((calc) => (
             <Link href={calc.href} key={calc.title} className="group">
               <Card className="h-full transform transition-all duration-300 ease-in-out hover:scale-105 hover:shadow-xl">
