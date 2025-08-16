@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Calculator, Percent, HeartPulse, MoveRight, Landmark } from 'lucide-react';
+import AdPlaceholder from '@/components/common/AdPlaceholder';
 
 const calculators = [
   {
@@ -40,6 +41,8 @@ export default function Home() {
           Your one-stop destination for a universe of calculators. Simple, fast, and powerful tools for your everyday needs.
         </p>
       </section>
+
+      <AdPlaceholder />
 
       <section className="mt-16">
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
