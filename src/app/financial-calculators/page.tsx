@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import AdPlaceholder from '@/components/common/AdPlaceholder';
 import FinancialCalculators from './FinancialCalculators';
 
 export const metadata: Metadata = {
@@ -17,11 +16,10 @@ export default function FinancialCalculatorsPage() {
         </p>
       </div>
 
-      <AdPlaceholder />
+      <div className="my-8">
+        <FinancialCalculators />
+      </div>
 
-      <FinancialCalculators />
-
-      <AdPlaceholder />
     </div>
   );
 }
