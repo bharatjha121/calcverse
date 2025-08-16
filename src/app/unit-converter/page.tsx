@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import UnitConverter from './UnitConverter';
+import AdPlaceholder from '@/components/common/AdPlaceholder';
 
 export const metadata: Metadata = {
   title: 'Unit Converter',
@@ -16,9 +17,13 @@ export default function UnitConverterPage() {
         </p>
       </div>
       
+      <AdPlaceholder />
+
       <div className="my-8">
         <UnitConverter />
       </div>
+
+      <AdPlaceholder />
 
     </div>
   );

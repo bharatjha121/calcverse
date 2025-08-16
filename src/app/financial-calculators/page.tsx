@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import FinancialCalculators from './FinancialCalculators';
+import AdPlaceholder from '@/components/common/AdPlaceholder';
 
 export const metadata: Metadata = {
   title: 'Financial Calculators India',
@@ -16,9 +17,13 @@ export default function FinancialCalculatorsPage() {
         </p>
       </div>
 
+      <AdPlaceholder />
+
       <div className="my-8">
         <FinancialCalculators />
       </div>
+
+      <AdPlaceholder />
 
     </div>
   );

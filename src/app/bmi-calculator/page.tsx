@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import BmiCalculator from './BmiCalculator';
+import AdPlaceholder from '@/components/common/AdPlaceholder';
 
 export const metadata: Metadata = {
   title: 'BMI Calculator',
@@ -16,9 +17,13 @@ export default function BmiCalculatorPage() {
         </p>
       </div>
 
+      <AdPlaceholder />
+
       <div className="my-8">
         <BmiCalculator />
       </div>
+
+      <AdPlaceholder />
 
     </div>
   );

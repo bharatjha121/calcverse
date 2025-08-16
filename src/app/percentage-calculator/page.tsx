@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import PercentageCalculator from './PercentageCalculator';
+import AdPlaceholder from '@/components/common/AdPlaceholder';
 
 export const metadata: Metadata = {
   title: 'Percentage Calculator',
@@ -16,9 +17,13 @@ export default function PercentageCalculatorPage() {
         </p>
       </div>
 
+      <AdPlaceholder />
+
       <div className="my-8">
         <PercentageCalculator />
       </div>
+
+      <AdPlaceholder />
 
     </div>
   );
